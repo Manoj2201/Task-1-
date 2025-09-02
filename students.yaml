@@ -1,0 +1,24 @@
+students:
+  - name: Riya Sharma
+    age: 14
+    grade: 9
+    subjects:
+      Mathematics: 88
+      Science: 92
+      English: 85
+
+  - name: Aarav Mehta
+    age: 15
+    grade: 10
+    subjects:
+      History: 76
+      Geography: 81
+      Computer Science: 95
+
+  - name: Ananya Gupta
+    age: 13
+    grade: 8
+    subjects:
+      Mathematics: 91
+      Arts: 89
+      English: 87
